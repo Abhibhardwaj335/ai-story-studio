@@ -1,0 +1,34 @@
+LICENSE — NOT YET CHOSEN
+
+This file is intentionally a placeholder. It is not a valid license
+grant as written, and this package should not be submitted, published,
+or distributed while this file is in this state.
+
+`plugin.json` currently declares:
+
+    "license": "SEE LICENSE IN LICENSE"
+
+...which points here. No actual license (MIT, Apache-2.0, a proprietary
+"all rights reserved" notice, or anything else) has been selected yet,
+because that is the publisher's decision to make, not one this
+development session should make on the publisher's behalf — a license
+is a legal commitment about what others may do with this code and with
+the plugin's own contents, and an invented choice could easily be wrong
+for the publisher's actual intent (e.g. open-source vs. proprietary).
+
+## What the publisher needs to do
+
+1. Decide the license (common choices for this kind of package: MIT,
+   Apache-2.0, or a proprietary "all rights reserved" notice if the
+   plugin's source should not be reused by others).
+2. Replace this entire file with the actual, complete license text,
+   including the real copyright holder name and year
+   (e.g. "Copyright (c) 2026 <publisher name>").
+3. Confirm `plugin.json`'s `"license"` field still matches (it can stay
+   as `"SEE LICENSE IN LICENSE"` if that's the current platform's
+   expected convention — re-verify this against current platform
+   documentation, since this convention could change).
+
+Until this file contains a real, complete license, treat this package
+as **not licensed for use, copying, or distribution by anyone other
+than the publisher.**
