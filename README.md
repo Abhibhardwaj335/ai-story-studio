@@ -24,12 +24,17 @@ test results. In short:
 - ✅ Acceptance tests and a regression checklist have been written and
   actually run against this repository (not just drafted) — see
   `tests/`.
-- ⬜ `plugin.json`'s publisher fields (`author.name`, `author.email`,
-  `author.url`, `homepage`, `repository`, `websiteURL`,
-  `privacyPolicyURL`, `termsOfServiceURL`) are still placeholders. They
-  need real values from the publisher before submission — see
-  "What the publisher still needs to do" below.
-- ⬜ No real public support/privacy/terms pages exist yet.
+- ✅ `plugin.json`'s publisher identity is filled in: author name, email,
+  website, homepage, and `websiteURL` all use real values. No
+  `repository` field is set (none was given — the field is optional
+  under the schema and was omitted rather than left as a placeholder).
+- ✅ License decided and added: MIT (see `LICENSE`, copyright Abhishek
+  Thakur, 2026). `plugin.json`'s `license` field updated to `"MIT"`.
+- ⬜ `privacyPolicyURL` and `termsOfServiceURL` in `plugin.json` are
+  still placeholders — no real public privacy/terms pages exist yet.
+  Required before public listing (spec §12) and likely required for
+  OpenAI Platform identity verification too (see Platform notes in
+  `docs/CONTINUITY.md`).
 - ✅ `plugin.json` fixed: a `"skills"` field that violated the actual
   Agent Plugins 1.0.0 manifest schema (closed schema, fetched and
   checked directly) has been removed. Remaining fields are schema-valid.
@@ -40,7 +45,6 @@ test results. In short:
   skills-only submission was not confirmed either way this session;
   verify directly in the live submission portal at
   `https://platform.openai.com/plugins` before relying on it.
-- ⬜ No LICENSE has been chosen yet (see `LICENSE` in this folder).
 
 **No public installation link exists for this plugin, and none should
 be shared, until it has actually been submitted, reviewed, and
@@ -50,7 +54,7 @@ approved by the hosting platform.**
 
 ```
 ai-story-studio/
-  plugin.json                 # package manifest (publisher fields still placeholders)
+  plugin.json                 # package manifest (publisher identity filled; privacy/terms URLs still placeholders)
   shared/                     # rules and templates every skill follows
   skills/                     # the 8 skills — see docs/user-guide.md
   examples/sample-short-animation-project/   # complete worked example
@@ -69,21 +73,18 @@ handled.
 
 ## For the publisher: what still needs to happen before submission
 
-1. **Supply real publisher identity and URLs** for `plugin.json`:
-   publisher name, support email, publisher website, homepage,
-   repository URL (or remove the field), and real public
-   website/privacy-policy/terms-of-service URLs. None of these should
-   be invented — the placeholders are intentional until you provide
-   real values.
-2. **Stand up real public pages** for support, privacy policy, and
-   terms of service before listing (specification §12 requires this;
+1. ~~Supply real publisher identity and URLs for `plugin.json`~~ — **done**:
+   author name (Abhishek Thakur), email, and website
+   (https://www.abhix.in/) are filled in; no `repository` field is set
+   since none was given.
+2. **Stand up real public privacy-policy and terms-of-service pages**
+   before listing (specification §12 requires this; `plugin.json`'s
+   `privacyPolicyURL` and `termsOfServiceURL` are still placeholders —
    do not use placeholder or invented URLs in a public listing).
 3. **Add the referenced image assets**: `assets/icon.png` and
    `assets/logo.png` (and any screenshots) — `plugin.json` references
    these paths but the files aren't in the repo yet.
-4. **Choose and add a real LICENSE.** The current `LICENSE` file is a
-   placeholder explaining that this decision is still open — it is not
-   a valid license grant as written.
+4. ~~Choose and add a real LICENSE~~ — **done**: MIT, see `LICENSE`.
 5. **Re-verify current platform packaging requirements** at
    `https://developers.openai.com/plugins/build/plugins` and
    `https://developers.openai.com/plugins/deploy/submission` (and the

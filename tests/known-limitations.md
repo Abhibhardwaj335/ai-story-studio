@@ -4,13 +4,18 @@ Referenced from `acceptance-test-cases.md`. See `docs/limitations.md` for
 the user-facing version of the limitations that matter to someone using
 the finished plugin (not the publisher-facing ones below).
 
-## LIM-01 — Publisher identity fields are placeholders
-`plugin.json`'s `author.name`, `author.email`, `author.url`, `homepage`,
-`repository`, and the three `extensions.com.openai` URL fields
-(`websiteURL`, `privacyPolicyURL`, `termsOfServiceURL`) are still literal
-`REPLACE_WITH_...` strings. These must be supplied by the publisher (real
-values, not invented ones) before the package is submission-ready. Not
-something this session can resolve — flagged for the user.
+## LIM-01 — Publisher identity: mostly resolved; two URLs still outstanding
+**Resolved this session:** `plugin.json`'s `author.name` (Abhishek
+Thakur), `author.email`, `author.url`, `homepage`, and
+`extensions.com.openai.websiteURL` now hold real, user-provided values
+(https://www.abhix.in/). No `repository` field is set — none was given,
+and the field is optional under the schema, so it was omitted rather
+than left as a placeholder.
+
+**Still outstanding:** `extensions.com.openai.privacyPolicyURL` and
+`termsOfServiceURL` remain `REPLACE_WITH_...` placeholders — no real
+public privacy-policy or terms-of-service page exists yet. These need
+real pages (content + URL) before submission; not invented here.
 
 ## LIM-02 — Platform packaging requirements re-verified this session; one real defect found and fixed, one prior claim corrected
 Re-verified in session 3 (2026-12-14) via live web search and a direct
@@ -41,10 +46,10 @@ instruction.
 
 ## LIM-03 — Listing materials and policy pages not yet created
 Spec §13's listing copy (name, descriptions, keywords) exists only inside
-the specification document, not as a standalone listing file. No real
-public support/privacy/terms pages exist. Required before public listing
-per spec §12; intentionally deferred until publisher identity (LIM-01) is
-known, since the pages' content depends on who the publisher is.
+the specification document, not as a standalone listing file. Publisher
+identity is now known (LIM-01), but real public privacy-policy and
+terms-of-service pages still don't exist. Required before public listing
+per spec §12 and likely for OpenAI Platform identity verification too.
 
 ## LIM-04 — "Needs review" downstream-flagging mechanism not exercised end-to-end
 The sample project (`examples/sample-short-animation-project/`) was built

@@ -30,9 +30,16 @@ Nothing yet beyond `1.0.0`'s pre-release content below.
   `docs/limitations.md`.
 - Root `README.md`, this `CHANGELOG.md`, and a placeholder `LICENSE`.
 
+### Changed (session 3)
+- Fixed a real schema violation in `plugin.json`: removed a `"skills"`
+  field not permitted by the Agent Plugins 1.0.0 manifest schema
+  (verified by fetching the schema directly).
+- Filled in real publisher identity in `plugin.json`: author name
+  (Abhishek Thakur), email, website/homepage (https://www.abhix.in/).
+- Chose MIT as the license; added real `LICENSE` text.
+
 ### Known gaps before this can be submitted
 See `README.md` ("For the publisher: what still needs to happen before
-submission") and `tests/known-limitations.md` for the full list —
-publisher identity/URLs, real public policy pages, icon/logo assets, a
-chosen license, and a pre-submission re-check of current platform
-packaging requirements.
+submission") and `tests/known-limitations.md` for the full list — real
+public privacy-policy/terms-of-service pages, icon/logo assets, and a
+pre-submission re-check of current platform packaging requirements.

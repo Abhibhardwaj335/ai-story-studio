@@ -4,13 +4,12 @@
   "version": "1.0.0",
   "description": "From imagination to production-ready storytelling: turn an idea into concept, characters, screenplay, scenes, storyboard and video-production prompts.",
   "author": {
-    "name": "REPLACE_WITH_PUBLISHER_NAME",
-    "email": "REPLACE_WITH_SUPPORT_EMAIL",
-    "url": "REPLACE_WITH_PUBLISHER_WEBSITE"
+    "name": "Abhishek Thakur",
+    "email": "abhibhardwaj335@gmail.com",
+    "url": "https://www.abhix.in/"
   },
-  "homepage": "REPLACE_WITH_PUBLIC_HOMEPAGE_URL",
-  "repository": "REPLACE_WITH_SOURCE_REPO_URL_OR_REMOVE",
-  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://www.abhix.in/",
+  "license": "MIT",
   "keywords": [
     "storytelling",
     "screenwriting",
@@ -24,7 +23,7 @@
     "com.openai": {
       "category": "Creativity & writing",
       "capabilities": [],
-      "websiteURL": "REPLACE_WITH_PUBLIC_HOMEPAGE_URL",
+      "websiteURL": "https://www.abhix.in/",
       "privacyPolicyURL": "REPLACE_WITH_PUBLIC_PRIVACY_POLICY_URL",
       "termsOfServiceURL": "REPLACE_WITH_PUBLIC_TERMS_URL",
       "defaultPrompt": [
