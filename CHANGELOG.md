@@ -38,8 +38,17 @@ Nothing yet beyond `1.0.0`'s pre-release content below.
   (Abhishek Thakur), email, website/homepage (https://www.abhix.in/).
 - Chose MIT as the license; added real `LICENSE` text.
 
+### Changed (session 4)
+- Published the privacy-policy and terms-of-service pages at real
+  public URLs: https://www.abhix.in/ai-story-studio/privacy and
+  https://www.abhix.in/ai-story-studio/terms (hosted as static pages
+  under `abhix-portfolio/public/ai-story-studio/`, deployed via that
+  repo's existing S3 + CloudFront `scripts/deploy.sh`).
+- `plugin.json`'s `privacyPolicyURL` and `termsOfServiceURL` updated
+  from placeholders to the live URLs above.
+
 ### Known gaps before this can be submitted
 See `README.md` ("For the publisher: what still needs to happen before
-submission") and `tests/known-limitations.md` for the full list — real
-public privacy-policy/terms-of-service pages, icon/logo assets, and a
-pre-submission re-check of current platform packaging requirements.
+submission") and `tests/known-limitations.md` for the full list — a
+pre-submission re-check of current platform packaging requirements,
+and real screenshots if the listing wants them.

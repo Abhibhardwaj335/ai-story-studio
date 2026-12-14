@@ -3,11 +3,10 @@
 **Publisher:** Abhishek Thakur ([abhibhardwaj335@gmail.com](mailto:abhibhardwaj335@gmail.com)) · [https://www.abhix.in/](https://www.abhix.in/)
 **Last updated:** 14 December 2026
 
-This page is written to be published at a real, public URL (for example
-`https://www.abhix.in/ai-story-studio/terms`) and linked from
-`plugin.json`'s `termsOfServiceURL` field once it is live. Until it is
-published at a real URL, it should not be referenced as a working link
-anywhere in a public submission.
+This page is published at **https://www.abhix.in/ai-story-studio/terms**
+(source: `abhix-portfolio/public/ai-story-studio/terms/index.html`,
+deployed via `abhix-portfolio/scripts/deploy.sh`) and linked from
+`plugin.json`'s `termsOfServiceURL` field.
 
 ## What this plugin is
 

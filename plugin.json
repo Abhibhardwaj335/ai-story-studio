@@ -24,8 +24,8 @@
       "category": "Creativity & writing",
       "capabilities": [],
       "websiteURL": "https://www.abhix.in/",
-      "privacyPolicyURL": "REPLACE_WITH_PUBLIC_PRIVACY_POLICY_URL",
-      "termsOfServiceURL": "REPLACE_WITH_PUBLIC_TERMS_URL",
+      "privacyPolicyURL": "https://www.abhix.in/ai-story-studio/privacy",
+      "termsOfServiceURL": "https://www.abhix.in/ai-story-studio/terms",
       "defaultPrompt": [
         "Help me turn a story idea into a short film plan",
         "Create a character for my story",

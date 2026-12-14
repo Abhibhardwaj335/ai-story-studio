@@ -30,11 +30,13 @@ test results. In short:
   under the schema and was omitted rather than left as a placeholder).
 - ✅ License decided and added: MIT (see `LICENSE`, copyright Abhishek
   Thakur, 2026). `plugin.json`'s `license` field updated to `"MIT"`.
-- 🟡 Privacy policy and terms-of-service page **content is drafted**
-  (`docs/privacy-policy-page.md`, `docs/terms-of-service-page.md`) but
-  **not yet published** anywhere. `plugin.json`'s `privacyPolicyURL`
-  and `termsOfServiceURL` stay placeholders until you host these pages
-  at a real URL (e.g. under abhix.in) and give me the links to fill in.
+- ✅ Privacy policy and terms-of-service pages are **published** at
+  https://www.abhix.in/ai-story-studio/privacy and
+  https://www.abhix.in/ai-story-studio/terms (source:
+  `abhix-portfolio/public/ai-story-studio/{privacy,terms}/index.html`,
+  deployed via `abhix-portfolio/scripts/deploy.sh`). `plugin.json`'s
+  `privacyPolicyURL` and `termsOfServiceURL` now point at these live
+  URLs.
 - ✅ `assets/icon.png` (512×512) and `assets/logo.png` created —
   referenced by `plugin.json`'s `composerIcon`/`logo` fields.
 - ✅ `plugin.json` fixed: a `"skills"` field that violated the actual
@@ -56,13 +58,13 @@ approved by the hosting platform.**
 
 ```
 ai-story-studio/
-  plugin.json                 # package manifest (publisher identity filled; privacy/terms URLs still placeholders)
+  plugin.json                 # package manifest (publisher identity + privacy/terms URLs all filled in)
   shared/                     # rules and templates every skill follows
   skills/                     # the 8 skills — see docs/user-guide.md
   examples/sample-short-animation-project/   # complete worked example
   tests/                      # acceptance tests + regression checklist, actually run
   docs/                       # user-guide, privacy, limitations (this folder)
-  assets/                     # icon.png / logo.png referenced by plugin.json (not yet added)
+  assets/                     # icon.png / logo.png referenced by plugin.json
 ```
 
 ## For users: how to use this
@@ -79,12 +81,10 @@ handled.
    author name (Abhishek Thakur), email, and website
    (https://www.abhix.in/) are filled in; no `repository` field is set
    since none was given.
-2. **Publish the drafted privacy-policy and terms-of-service pages**
-   (`docs/privacy-policy-page.md`, `docs/terms-of-service-page.md`) at
-   real public URLs, then give me those URLs so I can fill in
-   `plugin.json`'s `privacyPolicyURL` and `termsOfServiceURL` (specification
-   §12 requires real pages before listing — do not use placeholder or
-   invented URLs).
+2. ~~Publish the privacy-policy and terms-of-service pages~~ — **done**:
+   live at https://www.abhix.in/ai-story-studio/privacy and
+   https://www.abhix.in/ai-story-studio/terms; `plugin.json`'s
+   `privacyPolicyURL`/`termsOfServiceURL` are filled in accordingly.
 3. ~~Add the referenced image assets~~ — **done**: `assets/icon.png`
    and `assets/logo.png` exist. Add real screenshots when you have a
    working demo, if the listing wants them.

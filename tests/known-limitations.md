@@ -4,20 +4,17 @@ Referenced from `acceptance-test-cases.md`. See `docs/limitations.md` for
 the user-facing version of the limitations that matter to someone using
 the finished plugin (not the publisher-facing ones below).
 
-## LIM-01 — Publisher identity: mostly resolved; two URLs still outstanding
-**Resolved this session:** `plugin.json`'s `author.name` (Abhishek
-Thakur), `author.email`, `author.url`, `homepage`, and
-`extensions.com.openai.websiteURL` now hold real, user-provided values
-(https://www.abhix.in/). No `repository` field is set — none was given,
-and the field is optional under the schema, so it was omitted rather
-than left as a placeholder.
+## LIM-01 — Publisher identity: resolved
+`plugin.json`'s `author.name` (Abhishek Thakur), `author.email`,
+`author.url`, `homepage`, and `extensions.com.openai.websiteURL` hold
+real, user-provided values (https://www.abhix.in/). No `repository`
+field is set — none was given, and the field is optional under the
+schema, so it was omitted rather than left as a placeholder.
 
-**Still outstanding:** `extensions.com.openai.privacyPolicyURL` and
-`termsOfServiceURL` remain `REPLACE_WITH_...` placeholders. The page
-*content* is now drafted (`docs/privacy-policy-page.md`,
-`docs/terms-of-service-page.md`), but neither is published at a real
-URL yet — that step (hosting + confirming the URL) is the publisher's
-to do, then the two `plugin.json` fields can be filled in.
+`extensions.com.openai.privacyPolicyURL` and `termsOfServiceURL` are
+now filled in with real, live URLs
+(https://www.abhix.in/ai-story-studio/privacy and
+https://www.abhix.in/ai-story-studio/terms) — see LIM-03.
 
 ## LIM-02 — Platform packaging requirements re-verified this session; one real defect found and fixed, one prior claim corrected
 Re-verified in session 3 (2026-12-14) via live web search and a direct
@@ -46,14 +43,17 @@ Platform documentation can still change again before actual submission —
 re-verify once more immediately before that step, per the spec's own
 instruction.
 
-## LIM-03 — Listing materials drafted; policy pages drafted but not published
+## LIM-03 — Listing materials: policy pages now published
 Spec §13's listing copy (name, descriptions, keywords) exists only inside
-the specification document, not as a standalone listing file. Publisher
-identity is now known (LIM-01), and privacy-policy/terms-of-service page
-*text* now exists (`docs/privacy-policy-page.md`,
-`docs/terms-of-service-page.md`), but neither has been published at a
-real public URL. Required before public listing per spec §12 and likely
-for OpenAI Platform identity verification too.
+the specification document, not as a standalone listing file — that
+part is still just drafted. Publisher identity is known (LIM-01), and
+the privacy-policy/terms-of-service pages (`docs/privacy-policy-page.md`,
+`docs/terms-of-service-page.md`) are now published at real public URLs:
+https://www.abhix.in/ai-story-studio/privacy and
+https://www.abhix.in/ai-story-studio/terms. Source for the live pages is
+`abhix-portfolio/public/ai-story-studio/{privacy,terms}/index.html`,
+deployed via that repo's `scripts/deploy.sh` (S3 + CloudFront, bucket
+`abhix-portfolio`, distribution behind `abhix.in`).
 
 ## LIM-04 — "Needs review" downstream-flagging mechanism not exercised end-to-end
 The sample project (`examples/sample-short-animation-project/`) was built
