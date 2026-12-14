@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-story-studio",
+  "version": "1.0.0",
+  "description": "From imagination to production-ready storytelling: turn an idea into concept, characters, screenplay, scenes, storyboard and video-production prompts.",
+  "author": {
+    "name": "REPLACE_WITH_PUBLISHER_NAME",
+    "email": "REPLACE_WITH_SUPPORT_EMAIL",
+    "url": "REPLACE_WITH_PUBLISHER_WEBSITE"
+  },
+  "homepage": "REPLACE_WITH_PUBLIC_HOMEPAGE_URL",
+  "repository": "REPLACE_WITH_SOURCE_REPO_URL_OR_REMOVE",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "storytelling",
+    "screenwriting",
+    "character design",
+    "animation",
+    "storyboard",
+    "video prompts",
+    "creative writing"
+  ],
+  "skills": "./skills/",
+  "extensions": {
+    "com.openai": {
+      "category": "Creativity & writing",
+      "capabilities": [],
+      "websiteURL": "REPLACE_WITH_PUBLIC_HOMEPAGE_URL",
+      "privacyPolicyURL": "REPLACE_WITH_PUBLIC_PRIVACY_POLICY_URL",
+      "termsOfServiceURL": "REPLACE_WITH_PUBLIC_TERMS_URL",
+      "defaultPrompt": [
+        "Help me turn a story idea into a short film plan",
+        "Create a character for my story",
+        "Write a screenplay from my story idea"
+      ],
+      "brandColor": "#6B4EFF",
+      "composerIcon": "./assets/icon.png",
+      "logo": "./assets/logo.png",
+      "screenshots": []
+    }
+  }
+}
