@@ -30,11 +30,16 @@ test results. In short:
   need real values from the publisher before submission — see
   "What the publisher still needs to do" below.
 - ⬜ No real public support/privacy/terms pages exist yet.
-- ⬜ Current official platform packaging requirements were last
-  verified in a prior session (recorded in `docs/CONTINUITY.md`) and
-  **must be re-checked immediately before actual submission** —
-  platform documentation changes over time. Do not treat this README's
-  packaging description as current without that re-check.
+- ✅ `plugin.json` fixed: a `"skills"` field that violated the actual
+  Agent Plugins 1.0.0 manifest schema (closed schema, fetched and
+  checked directly) has been removed. Remaining fields are schema-valid.
+- ⬜ Platform packaging requirements were re-verified this session (see
+  `docs/CONTINUITY.md` "Platform notes") and **must be re-checked again
+  immediately before actual submission** — in particular, whether
+  website/support/privacy/terms URLs are truly optional for a
+  skills-only submission was not confirmed either way this session;
+  verify directly in the live submission portal at
+  `https://platform.openai.com/plugins` before relying on it.
 - ⬜ No LICENSE has been chosen yet (see `LICENSE` in this folder).
 
 **No public installation link exists for this plugin, and none should

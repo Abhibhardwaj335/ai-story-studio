@@ -12,16 +12,32 @@ the finished plugin (not the publisher-facing ones below).
 values, not invented ones) before the package is submission-ready. Not
 something this session can resolve — flagged for the user.
 
-## LIM-02 — Platform packaging requirements not re-verified this session
-The most recent platform verification on file is from the prior session
-(2026-12-14, session 2; see `docs/CONTINUITY.md`), which found that
-`agent-plugins.org/schemas/1.0.0` is the schema this repo's `plugin.json`
-targets, and that website/support/privacy/terms URLs are optional for
-skills-only ZIP submissions (though still good practice, and still
-required by spec §12 before public listing). This was not re-run in the
-current session. Per the spec's own instruction, this must be re-checked
-against current official documentation immediately before actual
-submission — platform requirements can change between sessions.
+## LIM-02 — Platform packaging requirements re-verified this session; one real defect found and fixed, one prior claim corrected
+Re-verified in session 3 (2026-12-14) via live web search and a direct
+fetch of the Agent Plugins 1.0.0 schema
+(`https://agent-plugins.org/schemas/1.0.0/plugin.schema.json`).
+
+Two findings:
+1. **Real defect, now fixed:** the schema is closed
+   (`"additionalProperties": false`), and `"skills": "./skills/"` — which
+   session 2 added to `plugin.json` — is not an allowed key. It has been
+   removed. The remaining fields (`$schema`, `name`, `version`,
+   `description`, `author`, `homepage`, `repository`, `license`,
+   `keywords`, `extensions`) are all within the schema's allowed set.
+2. **Prior claim corrected, not confirmed:** session 2 stated that
+   website/support/privacy/terms URLs are optional for skills-only ZIP
+   submissions. This session's search results instead showed these URLs
+   listed as part of OpenAI's general developer/business identity
+   verification requirement for public submissions, without a clear
+   skills-only exemption. Treat session 2's claim as **unconfirmed** —
+   plan for these URLs to be required, and verify the exact scope
+   directly in the live submission portal
+   (`https://platform.openai.com/plugins`) at submission time rather
+   than trusting either session's notes.
+
+Platform documentation can still change again before actual submission —
+re-verify once more immediately before that step, per the spec's own
+instruction.
 
 ## LIM-03 — Listing materials and policy pages not yet created
 Spec §13's listing copy (name, descriptions, keywords) exists only inside
