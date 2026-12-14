@@ -13,9 +13,11 @@ and the field is optional under the schema, so it was omitted rather
 than left as a placeholder.
 
 **Still outstanding:** `extensions.com.openai.privacyPolicyURL` and
-`termsOfServiceURL` remain `REPLACE_WITH_...` placeholders — no real
-public privacy-policy or terms-of-service page exists yet. These need
-real pages (content + URL) before submission; not invented here.
+`termsOfServiceURL` remain `REPLACE_WITH_...` placeholders. The page
+*content* is now drafted (`docs/privacy-policy-page.md`,
+`docs/terms-of-service-page.md`), but neither is published at a real
+URL yet — that step (hosting + confirming the URL) is the publisher's
+to do, then the two `plugin.json` fields can be filled in.
 
 ## LIM-02 — Platform packaging requirements re-verified this session; one real defect found and fixed, one prior claim corrected
 Re-verified in session 3 (2026-12-14) via live web search and a direct
@@ -44,12 +46,14 @@ Platform documentation can still change again before actual submission —
 re-verify once more immediately before that step, per the spec's own
 instruction.
 
-## LIM-03 — Listing materials and policy pages not yet created
+## LIM-03 — Listing materials drafted; policy pages drafted but not published
 Spec §13's listing copy (name, descriptions, keywords) exists only inside
 the specification document, not as a standalone listing file. Publisher
-identity is now known (LIM-01), but real public privacy-policy and
-terms-of-service pages still don't exist. Required before public listing
-per spec §12 and likely for OpenAI Platform identity verification too.
+identity is now known (LIM-01), and privacy-policy/terms-of-service page
+*text* now exists (`docs/privacy-policy-page.md`,
+`docs/terms-of-service-page.md`), but neither has been published at a
+real public URL. Required before public listing per spec §12 and likely
+for OpenAI Platform identity verification too.
 
 ## LIM-04 — "Needs review" downstream-flagging mechanism not exercised end-to-end
 The sample project (`examples/sample-short-animation-project/`) was built

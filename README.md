@@ -30,11 +30,13 @@ test results. In short:
   under the schema and was omitted rather than left as a placeholder).
 - ✅ License decided and added: MIT (see `LICENSE`, copyright Abhishek
   Thakur, 2026). `plugin.json`'s `license` field updated to `"MIT"`.
-- ⬜ `privacyPolicyURL` and `termsOfServiceURL` in `plugin.json` are
-  still placeholders — no real public privacy/terms pages exist yet.
-  Required before public listing (spec §12) and likely required for
-  OpenAI Platform identity verification too (see Platform notes in
-  `docs/CONTINUITY.md`).
+- 🟡 Privacy policy and terms-of-service page **content is drafted**
+  (`docs/privacy-policy-page.md`, `docs/terms-of-service-page.md`) but
+  **not yet published** anywhere. `plugin.json`'s `privacyPolicyURL`
+  and `termsOfServiceURL` stay placeholders until you host these pages
+  at a real URL (e.g. under abhix.in) and give me the links to fill in.
+- ✅ `assets/icon.png` (512×512) and `assets/logo.png` created —
+  referenced by `plugin.json`'s `composerIcon`/`logo` fields.
 - ✅ `plugin.json` fixed: a `"skills"` field that violated the actual
   Agent Plugins 1.0.0 manifest schema (closed schema, fetched and
   checked directly) has been removed. Remaining fields are schema-valid.
@@ -77,13 +79,15 @@ handled.
    author name (Abhishek Thakur), email, and website
    (https://www.abhix.in/) are filled in; no `repository` field is set
    since none was given.
-2. **Stand up real public privacy-policy and terms-of-service pages**
-   before listing (specification §12 requires this; `plugin.json`'s
-   `privacyPolicyURL` and `termsOfServiceURL` are still placeholders —
-   do not use placeholder or invented URLs in a public listing).
-3. **Add the referenced image assets**: `assets/icon.png` and
-   `assets/logo.png` (and any screenshots) — `plugin.json` references
-   these paths but the files aren't in the repo yet.
+2. **Publish the drafted privacy-policy and terms-of-service pages**
+   (`docs/privacy-policy-page.md`, `docs/terms-of-service-page.md`) at
+   real public URLs, then give me those URLs so I can fill in
+   `plugin.json`'s `privacyPolicyURL` and `termsOfServiceURL` (specification
+   §12 requires real pages before listing — do not use placeholder or
+   invented URLs).
+3. ~~Add the referenced image assets~~ — **done**: `assets/icon.png`
+   and `assets/logo.png` exist. Add real screenshots when you have a
+   working demo, if the listing wants them.
 4. ~~Choose and add a real LICENSE~~ — **done**: MIT, see `LICENSE`.
 5. **Re-verify current platform packaging requirements** at
    `https://developers.openai.com/plugins/build/plugins` and
